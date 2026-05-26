@@ -1,0 +1,18 @@
+﻿@model IEnumerable<Lab3_SafiullinaAI_BPI2302.Models.Vegetable>
+
+@{
+    ViewData["Title"] = "Отсортированные овощи";
+}
+
+<h2>Отсортированные овощи</h2>
+
+<table class="table">
+    <thead>
+        <tr><th>Название</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr><td>@item.Name</td></tr>
+        }
+    </tbody>

@@ -1,0 +1,18 @@
+﻿@model IEnumerable<System.Linq.IGrouping<string, Lab3_SafiullinaAI_BPI2302.Models.Vegetable>>
+
+@{
+    ViewData["Title"] = "Овощи по буквам";
+}
+
+<h2>Овощи, сгруппированные по первой букве</h2>
+
+@foreach (var group in Model)
+{
+    <h3>Буква: @group.Key</h3>
+    <ul>
+        @foreach (var veg in group)
+        {
+            <li>@veg.Name</li>
+        }
+    </ul>
+}
